@@ -540,7 +540,7 @@ html[data-theme-mode="system"] .theme-picker button[data-set-theme="system"] { b
   .mini-stack i:nth-child(2) { border-color: transparent; background: var(--primary); }
   .social-links { margin-top: 12px; font-size: 12px; }
   .hero-visual { display: flex; margin-top: 12px; }
-  .portrait-gallery { width: min(100%, 280px); }
+  .portrait-gallery { width: min(100%, 380px); }
   .portrait-main { border-radius: 25px; }
   .glass-chip { padding: 6px 9px; font-size: 8px; }
   .chip-certified { top: 3%; right: 0; }
