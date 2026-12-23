@@ -1,33 +1,34 @@
 {
-  "name": "rytchie-portfolio",
+  "name": "richard-macharia-portfolio",
+  "version": "1.0.0",
   "private": true,
-  "version": "0.0.0",
   "scripts": {
-    "dev": "next dev -p 3000",
+    "dev": "next dev",
     "build": "next build",
-    "start": "next start -p 3000",
-    "clean": "rm -rf .next",
-    "lint": "tsc --noEmit"
+    "start": "next start",
+    "lint": "eslint .",
+    "sanity:seed": "node --env-file=.env.local scripts/seed-sanity.mjs"
   },
   "dependencies": {
-    "lucide-react": "^0.546.0",
-    "motion": "^12.23.24",
-    "next": "^15.4.6",
-    "react": "^19.0.1",
-    "react-dom": "^19.0.1",
-    "gray-matter": "^4.0.3",
-    "react-markdown": "^10.1.0",
-    "rehype-highlight": "^7.0.2",
-    "remark-gfm": "^4.0.1"
+    "@portabletext/react": "^4.0.3",
+    "@portabletext/types": "^2.0.15",
+    "next": "^15.3.0",
+    "next-sanity": "^11.6.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sanity": "^4.11.0",
+    "shiki": "^4.8.2",
+    "styled-components": "^6.7.0"
+  },
+  "overrides": {
+    "postcss": "^8.5.35"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.1.14",
-    "@types/node": "^22.14.0",
-    "@types/react": "^19.2.15",
-    "@types/react-dom": "^19.2.3",
-    "eslint": "^9.39.4",
-    "eslint-config-next": "^16.2.6",
-    "tailwindcss": "^4.1.14",
-    "typescript": "~5.8.2"
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^15.3.0",
+    "typescript": "^5.0.0"
   }
 }
